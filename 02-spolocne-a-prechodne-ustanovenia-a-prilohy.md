@@ -211,17 +211,17 @@ Splnomocnenie je rozsiahle a pre aplikáciu zákona rozhodujúce — mnohé usta
 
 **Znenie predpisu:**
 
-> (1) Fyzická osoba s ťažkým zdravotným postihnutím podľa osobitného predpisu[1] v znení účinnom do 31. augusta 2025 sa považuje za fyzickú osobu s ťažkým zdravotným postihnutím podľa tohto zákona, najdlhšie do
+> (1) Fyzická osoba s ťažkým zdravotným postihnutím podľa osobitného predpisu[1a] v znení účinnom do 31. augusta 2025 sa považuje za fyzickú osobu s ťažkým zdravotným postihnutím podľa tohto zákona, najdlhšie do
 >
 > a) právoplatnosti integrovaného posudku alebo do právoplatnosti rozhodnutia o zastavení konania podľa § 8 ods. 2, ak konanie začalo z vlastného podnetu správneho orgánu, alebo
 >
-> b) právoplatnosti rozhodnutia o preukaze fyzickej osoby s ťažkým zdravotným postihnutím, preukaze fyzickej osoby s ťažkým zdravotným postihnutím so sprievodcom alebo o parkovacom preukaze pre fyzickú osobu so zdravotným postihnutím podľa osobitného predpisu[1] v znení účinnom od 1. septembra 2025.
+> b) právoplatnosti rozhodnutia o preukaze fyzickej osoby s ťažkým zdravotným postihnutím, preukaze fyzickej osoby s ťažkým zdravotným postihnutím so sprievodcom alebo o parkovacom preukaze pre fyzickú osobu so zdravotným postihnutím podľa osobitného predpisu[1a] v znení účinnom od 1. septembra 2025.
 >
-> (2) Ak odsek 3 neustanovuje inak, fyzická osoba s druhom odkázanosti podľa osobitného predpisu[1] v znení účinnom do 31. augusta 2025 sa považuje za fyzickú osobu s rovnakým druhom odkázanosti podľa tohto zákona najdlhšie do právoplatnosti integrovaného posudku alebo do právoplatnosti rozhodnutia o zastavení konania podľa § 8 ods. 2, ak konanie začalo z vlastného podnetu správneho orgánu.
+> (2) Ak odsek 3 neustanovuje inak, fyzická osoba s druhom odkázanosti podľa osobitného predpisu[1a] v znení účinnom do 31. augusta 2025 sa považuje za fyzickú osobu s rovnakým druhom odkázanosti podľa tohto zákona najdlhšie do právoplatnosti integrovaného posudku alebo do právoplatnosti rozhodnutia o zastavení konania podľa § 8 ods. 2, ak konanie začalo z vlastného podnetu správneho orgánu.
 >
 > (3) Najdlhšie do právoplatnosti integrovaného posudku alebo do právoplatnosti rozhodnutia o zastavení konania podľa § 8 ods. 2, ak konanie začalo z vlastného podnetu správneho orgánu, sa
 >
-> a) fyzická osoba odkázaná na opatrovanie podľa osobitného predpisu[1] v znení účinnom do 31. augusta 2025, ktorej stupeň odkázanosti je
+> a) fyzická osoba odkázaná na opatrovanie podľa osobitného predpisu[1a] v znení účinnom do 31. augusta 2025, ktorej stupeň odkázanosti je
 >
 > 1. V podľa osobitného predpisu[2] v znení účinnom do 31. augusta 2025, považuje za fyzickú osobu odkázanú na pomoc inej fyzickej osoby, ktorej stupeň odkázanosti je IV podľa tohto zákona,
 >
@@ -241,7 +241,7 @@ Splnomocnenie je rozsiahle a pre aplikáciu zákona rozhodujúce — mnohé usta
 >
 > (4) Fyzická osoba odkázaná na sociálnu službu v zariadení podporovaného bývania podľa osobitného predpisu[2] v znení účinnom do 31. augusta 2025 sa považuje za fyzickú osobu odkázanú na dohľad podľa tohto zákona najdlhšie do právoplatnosti integrovaného posudku alebo do právoplatnosti rozhodnutia o zastavení konania podľa § 8 ods. 2, ak konanie začalo z vlastného podnetu správneho orgánu.
 
-*Poznámka pod čiarou:* [1] Zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+*Poznámka pod čiarou:* [1a] Zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
 *Poznámka pod čiarou:* [2] Zákon č. 448/2008 Z. z. o sociálnych službách a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení neskorších predpisov.
 

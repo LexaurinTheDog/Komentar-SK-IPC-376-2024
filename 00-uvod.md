@@ -4,20 +4,20 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie zákona účinné od **1. 7. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu spracovania (9. 12. 2026). Slov-Lex eviduje k zákonu päť časových znení; jedným z nich je budúce znenie účinné od **31. 12. 2026**, ktorého obsah tento komentár nevykladá. Pri aplikácii zákona po tomto dni treba preto vždy overiť aktuálne znenie. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad. Novelizačné články (čl. II až XI) sú vyložené z hľadiska ich systémovej funkcie a väzby na čl. I; obsah novelizovaných ustanovení iných zákonov, ktorý z textu zdroja nevyplýva, sa nevykladá.
+Komentár vykladá znenie zákona účinné od **31. 12. 2026** podľa portálu [Slov-Lex](https://www.slov-lex.sk/). Komentár bol aktualizovaný na znenie účinné od 31. 12. 2026; prepracované boli ustanovenia § 1, § 7, § 8 a § 14 (novela zákonom č. 406/2025 Z. z., ktorá do integrovaného posudzovania zapojila nový príspevok na pomoc pri odkázanosti na pomoc inej fyzickej osoby); v § 22 bola aktualizovaná len citácia znenia (prečíslovaná poznámka pod čiarou). Pôvodne komentár vykladal znenie účinné od 1. 7. 2026. Ku dňu aktualizácie (23. 12. 2026) neeviduje Slov-Lex žiadne ďalšie budúce znenie zákona; pri aplikácii zákona treba aj tak vždy overiť aktuálne znenie. Komentár obsahuje doslovné znenie každého ustanovenia, poznámky pod čiarou zo zdroja a jeho vecný výklad. Novelizačné články (čl. II až XI) sú vyložené z hľadiska ich systémovej funkcie a väzby na čl. I; obsah novelizovaných ustanovení iných zákonov, ktorý z textu zdroja nevyplýva, sa nevykladá.
 
 ## Základné údaje
 
 - **Číslo:** 376/2024 Z. z., **Názov:** zákon o integrovanej posudkovej činnosti a o zmene a doplnení niektorých zákonov
 - **Účinnosť:** 1. augusta 2025 (len čl. VII bod 86); ostatné ustanovenia 1. septembra 2025 (čl. XII)
-- **Konsolidované znenie účinné od:** 1. 7. 2026; budúce znenie od 31. 12. 2026
-- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2024/376/20260701.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2024/376/ZZ_2024_376_20260701.pdf)
+- **Konsolidované znenie účinné od:** 31. 12. 2026 (aktualizácia z 1. 7. 2026; novela zákonom č. 406/2025 Z. z.)
+- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2024/376/20261231.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2024/376/ZZ_2024_376_20261231.pdf)
 - **Rozsah komentára:** 40 jednotiek (§ 1 – § 24 čl. I, prílohy č. 1 až 5, čl. II – čl. XII) v 3 kapitolách
 - **Novelizované predpisy:** zákon č. 453/2003 Z. z. (čl. II), zákon č. 552/2003 Z. z. (čl. III), zákon č. 553/2003 Z. z. (čl. IV), zákon č. 5/2004 Z. z. (čl. V), zákon č. 305/2005 Z. z. (čl. VI), zákon č. 447/2008 Z. z. (čl. VII), zákon č. 448/2008 Z. z. (čl. VIII), zákon č. 417/2013 Z. z. (čl. IX), zákon č. 55/2017 Z. z. (čl. X), zákon č. 112/2018 Z. z. (čl. XI)
 
 ## Postavenie zákona v systéme
 
-Zákon je procesno-hmotnoprávnym „posudkovým“ predpisom, ktorý sám neposkytuje dávky ani služby. Jeho výstupom je integrovaný posudok, na ktorý nadväzujú tri vecné predpisy: zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia (peňažné príspevky, preukazy, parkovací preukaz), zákon č. 448/2008 Z. z. o sociálnych službách (prístup k sociálnym službám podmieneným odkázanosťou) a zákon č. 112/2018 Z. z. o sociálnej ekonomike a sociálnych podnikoch (dlhodobé zdravotné postihnutie). Na konanie sa subsidiárne vzťahuje správny poriadok s odchýlkami (§ 4). Podrobnosti posudzovania, vzory posudkov a dotazníkov, rozsah odkázanosti a osobnej asistencie a odborné konzílium ustanovuje vykonávací predpis Ministerstva práce, sociálnych vecí a rodiny vydaný po dohode s Ministerstvom zdravotníctva (§ 21).
+Zákon je procesno-hmotnoprávnym „posudkovým“ predpisom, ktorý sám neposkytuje dávky ani služby. Jeho výstupom je integrovaný posudok, na ktorý nadväzujú tri vecné predpisy: zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia (peňažné príspevky, preukazy, parkovací preukaz), zákon č. 448/2008 Z. z. o sociálnych službách (prístup k sociálnym službám podmieneným odkázanosťou) a zákon č. 112/2018 Z. z. o sociálnej ekonomike a sociálnych podnikoch (dlhodobé zdravotné postihnutie). Od 31. 12. 2026 je integrovaný posudok podkladom aj pre príspevok na pomoc pri odkázanosti na pomoc inej fyzickej osoby podľa zákona č. 406/2025 Z. z. (§ 1 ods. 3 písm. a), § 7 ods. 4, § 8 ods. 3, § 14 ods. 2). Na konanie sa subsidiárne vzťahuje správny poriadok s odchýlkami (§ 4). Podrobnosti posudzovania, vzory posudkov a dotazníkov, rozsah odkázanosti a osobnej asistencie a odborné konzílium ustanovuje vykonávací predpis Ministerstva práce, sociálnych vecí a rodiny vydaný po dohode s Ministerstvom zdravotníctva (§ 21).
 
 ## Systematika zákona
 
@@ -44,7 +44,7 @@ Zákon má dvanásť článkov. Čl. I obsahuje vlastnú úpravu a člení sa do
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 1. 7. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 31. 12. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
 
 ## Licencia a výhrada
 

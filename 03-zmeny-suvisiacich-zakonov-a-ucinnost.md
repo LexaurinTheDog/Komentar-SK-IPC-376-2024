@@ -701,7 +701,9 @@ Toto posúdenie **nie je** súčasťou integrovaného posudku. Ide o samostatnú
 >
 > 89. Prílohy č. 2 až 7 a 18 sa vypúšťajú.
 
-*Poznámka pod čiarou:* [1] Zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+*Poznámka pod čiarou:* [1a] Zákon č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+
+*Poznámka pod čiarou:* [1] Zákon č. 406/2025 Z. z. o príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby a o zmene a doplnení niektorých zákonov.
 
 **Výklad:**
 
